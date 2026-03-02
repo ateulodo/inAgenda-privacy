@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - inAgenda</title>
+  <meta name="description" content="Informativa privacy dell'app inAgenda" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #555;
+      --card: #f7f7f8;
+      --accent: #0a66c2;
+      --border: #e6e6e8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --fg: #f2f4f8;
+        --muted: #c0c6d0;
+        --card: #151922;
+        --accent: #6eb4ff;
+        --border: #2a3140;
+      }
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+
+    .meta {
+      color: var(--muted);
+      margin-top: -8px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 18px 12px;
+      margin: 0 0 16px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      line-height: 1.25;
+      font-size: 1.9rem;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      line-height: 1.3;
+      font-size: 1.15rem;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 12px 22px;
+      padding: 0;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy - inAgenda</h1>
+    <p class="meta">Ultimo aggiornamento: 2 marzo 2026</p>
+
+    <section>
+      <h2>1. Introduzione</h2>
+      <p>
+        Questa informativa descrive come l'app <strong>inAgenda</strong> gestisce i dati degli utenti.
+        inAgenda è un'app mobile (Android/iOS) sviluppata in Flutter per la gestione dei turni ferroviari,
+        destinata a personale autorizzato in ambito professionale.
+      </p>
+      <p>
+        L'app è progettata con approccio <strong>local-first</strong>: i dati operativi sono salvati principalmente sul dispositivo
+        e l'utilizzo offline è supportato.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Tipologie di dati raccolti</h2>
+      <p>inAgenda tratta solo i dati necessari al funzionamento del servizio:</p>
+      <ul>
+        <li><strong>Dati di account</strong>: identificativo utente e informazioni di accesso (tramite provider Google/Apple via Firebase Authentication).</li>
+        <li><strong>Dati operativi inseriti dall'utente</strong>: turni, servizi, note e allegati associati alle attività.</li>
+        <li><strong>Dati tecnici minimi</strong>: informazioni necessarie alla sincronizzazione e alla sicurezza dell'accesso.</li>
+      </ul>
+      <p>
+        <strong>Non</strong> vendiamo dati personali, <strong>non</strong> mostriamo pubblicità e <strong>non</strong> eseguiamo tracciamento per finalità di marketing.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Autenticazione</h2>
+      <p>
+        L'accesso all'app avviene tramite <strong>Firebase Authentication</strong> con provider Google o Apple.
+        L'accesso è consentito solo a utenti autorizzati secondo le regole di abilitazione previste dal servizio.
+      </p>
+      <p>
+        L'autenticazione viene usata esclusivamente per identificare l'utente e applicare le policy di accesso.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Conservazione dei dati</h2>
+      <p>
+        I dati dell'agenda sono conservati principalmente in locale sul dispositivo (database SQLite).
+        L'app può funzionare anche senza connessione internet.
+      </p>
+      <p>
+        Se l'utente abilita la sincronizzazione cloud, alcuni dati possono essere sincronizzati su infrastrutture Firebase
+        per allineare i contenuti tra dispositivi.
+      </p>
+      <p>
+        I dati restano disponibili finché l'utente non li elimina o richiede la disattivazione del proprio accesso.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Servizi di terze parti (Firebase)</h2>
+      <p>
+        inAgenda utilizza servizi Firebase per funzionalità specifiche, in particolare:
+      </p>
+      <ul>
+        <li>Firebase Authentication (login e gestione sessione).</li>
+        <li>Servizi cloud opzionali per sincronizzazione e funzioni accessorie.</li>
+      </ul>
+      <p>
+        L'uso di questi servizi è limitato alle finalità tecniche necessarie all'erogazione dell'app.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Sicurezza dei dati</h2>
+      <p>
+        Adottiamo misure tecniche e organizzative ragionevoli per proteggere i dati da accessi non autorizzati,
+        perdita o uso improprio.
+      </p>
+      <p>
+        Le protezioni includono controllo accessi, gestione autenticazione e regole lato backend.
+        Nessun sistema è completamente privo di rischio, ma il servizio viene gestito con criteri di sicurezza coerenti con il suo scopo professionale.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Diritti dell'utente</h2>
+      <p>L'utente può:</p>
+      <ul>
+        <li>accedere ai propri dati all'interno dell'app;</li>
+        <li>modificare o eliminare i dati inseriti;</li>
+        <li>richiedere chiarimenti o supporto sulla gestione dei dati;</li>
+        <li>richiedere disattivazione dell'accesso, quando applicabile.</li>
+      </ul>
+      <p>
+        Per richieste specifiche è possibile contattare il riferimento indicato nella sezione Contatti.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Modifiche alla privacy policy</h2>
+      <p>
+        Questa informativa può essere aggiornata nel tempo per adeguamenti tecnici, evoluzioni funzionali o modifiche normative.
+        La versione più recente è quella pubblicata su questa pagina, con data di ultimo aggiornamento.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Contatti</h2>
+      <p>
+        Per domande relative alla privacy o alla gestione dei dati puoi contattarci a:
+        <a href="mailto:inagenda@inmarcia.org">inagenda@inmarcia.org</a>
+      </p>
+      <p class="small">
+        Questa policy è predisposta per la pubblicazione su GitHub Pages e per la sezione Privacy Policy in Google Play Console.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
